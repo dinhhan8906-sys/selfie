@@ -1,0 +1,5 @@
+{
+  "name": "AI Virtual Try-On",
+  "description": "A virtual try-on application using Gemini 2.5 Flash Image to extract clothing and apply it to a target model with custom backgrounds and poses.",
+  "requestFramePermissions": []
+}
